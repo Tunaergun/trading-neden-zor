@@ -2,7 +2,7 @@
 
 Kazananlar baştan mı farklıydı, yoksa yolda mı değişti? Bu araştırma, soruyu gerçek trader verileri kullanan akademik çalışmalar ve resmî raporlarla yanıtlamaya çalışıyor.
 
-**[Raporun tamamı (PDF, 6 sayfa)](trading-neden-zor-rapor.pdf)**
+**[Raporun tamamı (PDF, 7 sayfa)](trading-neden-zor-rapor.pdf)**
 
 ## Öne çıkan bulgular
 
